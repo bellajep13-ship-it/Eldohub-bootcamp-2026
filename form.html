@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p{
+            color:pink;
+
+        }
+    </style>
+<body>
+    <h1>Learner information form</h1>
+    <!--The form tag wraps everything-->
+    <form>
+
+        <!--Text input-->
+        <label for="name">Full name:</label>
+        <input type="text" id="name" name="name">
+        <br></br>
+
+        <!--Email input-->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+        <br></br>
+
+        <!--Dropdown menu-->
+        <label for="course">Course:</label>
+        <select id="course" name="course">
+            <option>HTML</option>
+            <option>CSS</option>
+            <option>javascript</option>
+        </select>
+        <br></br>
+
+        <!--Radio buttons (pick one)-->
+        <p>How confident are you?</p>
+        <input type="radio" id="low" name="confidence">
+        <label for="low">Not yet</label>
+        <input type="radio" id="mid" name="confidence">
+        <label for="mid">Getting there</label>
+        <input type="radio" id="high" name="confidence">
+        <label for="high">very</label>
+        <br></br>
+
+        <!--Checkboxes (pick many) -->
+        <p>What do you want to learn?</p>
+        <input type="checkbox" id="forms" name="topics">
+        <label for="forms">Forms</label>
+        <input type="checkbox" id="tables" name="topics">
+        <label for="tables">Tables</label>
+        <input type="checkbox" id="links" name="topics">
+        <label for="links">Links</label>
+        <br></br>
+         
+        <!--Big text box -->
+        <label for="comments">Comments:</label><br>
+        <textarea id="comments" name="comments" rows="4" cols="40"></textarea>
+        <br></br>
+        
+        <!--Buttons-->
+        <button type="submit">Submit</button>
+        <button type="reset">Clear</button>
+        </form>
+        
+    </body>
+    
+</body>
+</html>

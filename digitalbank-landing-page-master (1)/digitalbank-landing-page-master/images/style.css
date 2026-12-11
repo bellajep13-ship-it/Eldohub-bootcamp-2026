@@ -1,0 +1,35 @@
+body{
+    width: 70px;
+    margin: auto;
+}
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 22px;
+    align-items: center;
+}
+.navigation {
+    display: flex;
+    gap: 45px;
+    flex-direction: row;
+}
+.navigation a{
+    text-decoration: none;
+    color: black;
+    justify-content: space-between;
+}
+.button{
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+}
+ img{
+    position: relative;
+    left: 23px;
+
+}
+title{
+    display: flex;
+    flex-direction: row;
+}
